@@ -1,0 +1,30 @@
+dlrover/python/tests/test_common_util.py
+  s_c76c7c603fad31::t_34c3acb23e7263 106
+  s_c76c7c603fad31::t_f641f25916eeda 79-103,107-116
+  s_c76c7c603fad31::t_bbcf0b94484007 20-21,25-32
+  s_c76c7c603fad31::t_f8b7763c336660 33-34
+dlrover/python/util/dlrover_pickle.py
+  s_c76c7c603fad31::t_42f620bb7f6fdd 16,18-92,97-101,105-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "18935b08b33277e6c77cf8fb015c23755d54e7ce",
+  "prompts": {},
+  "sessions": {
+    "s_c76c7c603fad31": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "02bb9fe0-b49f-43d8-bff0-dfd9948c2045",
+        "model": "glink/GLM-5.4-SPOT:glink_domestic"
+      },
+      "human_author": "Ma Jie Yue <jieyue.majy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_34c3acb23e7263": 1,
+    "t_42f620bb7f6fdd": 1,
+    "t_bbcf0b94484007": 1,
+    "t_f641f25916eeda": 1
+  }
+}
